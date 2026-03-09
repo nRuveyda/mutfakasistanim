@@ -1,0 +1,93 @@
+/* Custom styles for micro-animations and scrollbars */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Card interactions */
+.product-card {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom Webkit Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #deded0;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b0c4b1;
+}
+
+/* Dynamic Status Borders */
+.status-urgent {
+    border-left: 5px solid #e6a8a8; /* bg-pastel-danger */
+}
+
+.status-warning {
+    border-left: 5px solid #f0c987; /* bg-pastel-warning */
+}
+
+.status-safe {
+    border-left: 5px solid #a3c9a8; /* bg-pastel-safe */
+}
+
+.status-expired {
+    border-left: 5px solid #9ca3af; /* bg-pastel-expired */
+    background-color: #f9fafb !important;
+}
+
+.status-expired .product-title {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.status-expired img, 
+.status-expired .status-badge {
+    filter: grayscale(100%);
+}
+
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+/* Shopping Item Checkbox */
+.shopping-checkbox {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: #b0c4b1;
+    transition: all 0.2s ease-in-out;
+}
+
+.shopping-checkbox:hover {
+    transform: scale(1.1);
+}

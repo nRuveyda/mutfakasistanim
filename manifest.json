@@ -1,0 +1,23 @@
+{
+  "name": "Akıllı Mutfak Stok Takibi",
+  "short_name": "Akıllı Mutfak",
+  "description": "Mutfak stok, alışveriş ve israf takibi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#b0c4b1",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
